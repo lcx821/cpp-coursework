@@ -1,0 +1,39 @@
+# Visual Studio local state and build output
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ipch/
+build/
+out/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.ipch
+*.tlog
+*.log
+# Original archives are retained locally; extracted sources are in projects/.
+archives/*
+!archives/README.md
+*.rar
+# Machine-specific files and credentials
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+!.env.example
+*.pem
+*.key

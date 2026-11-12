@@ -1,0 +1,6 @@
+# Keep original source encodings and line endings unchanged.
+* -text
+*.pdf binary
+*.docx binary
+*.png binary
+*.dat binary
